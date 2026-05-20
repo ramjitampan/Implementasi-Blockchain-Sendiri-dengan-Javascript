@@ -1,0 +1,32 @@
+{
+  "name": "tugasblockchain_minggu14_ramzy-junfaris-h",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+
+    "start": "nodemon --watch src -d js src/api.js",
+
+    "node1": "nodemon --watch src -d js src/api.js 3001 http://localhost:3001",
+
+    "node2": "nodemon --watch src -d js src/api.js 3002 http://localhost:3002",
+
+    "node3": "nodemon --watch src -d js src/api.js 3003 http://localhost:3003",
+
+    "node4": "nodemon --watch src -d js src/api.js 3004 http://localhost:3004",
+
+    "node5": "nodemon --watch src -d js src/api.js 3005 http://localhost:3005"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14",
+    "request": "^2.88.2",
+    "request-promise": "^4.2.6",
+    "sha256": "^0.2.0",
+    "uuid": "^14.0.0"
+  }
+}
